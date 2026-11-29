@@ -31,6 +31,13 @@ class PublisherTests(unittest.TestCase):
         import publisher
         policy=json.loads((publisher.ROOT/'selection-policy.json').read_text())
         cases=[
+            ('Wartonno', 'Echoes of the Liminal', 118588167376171),
+            ('Clet Valentine', "What I'm Trying To Say Is", 121699214356708),
+            ('Love Sleep Repeat', 'Autumn Lofi Lounge', 79930756748021),
+            ('Entspannungsmusik', 'O Holy Night (Celestial Ambient)', 112503816496228),
+            ('KPM Main Series', 'Friendship (a)', 1841271614),
+            ('Walt Rockman', 'Racing Monster Trucks A', 1845864592),
+            ('Sonoton Music', 'Space Mystery', 1846218442),
             ('Sonoton Vanguard', 'Slaughter The Sons Of Anathema B', 9038838298),
             ('Annihilation', 'Creatures Of Power', 9039940977),
             ('Pantheon Classics', 'Peer Gynt Suite No.1 1st Mov. Morning', 1843564290),

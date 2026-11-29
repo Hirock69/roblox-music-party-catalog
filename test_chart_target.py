@@ -55,6 +55,13 @@ class ChartTargetTests(unittest.TestCase):
     def test_november_screenshot_ng_backfills_hot_from_lower_ranks(self):
         policy=json.loads((publisher.ROOT/'selection-policy.json').read_text())
         forbidden=[
+            {'assetId': 118588167376171, 'artist': 'Wartonno', 'title': 'Echoes of the Liminal', 'albumArtAssetId': 1},
+            {'assetId': 121699214356708, 'artist': 'Clet Valentine', 'title': "What I'm Trying To Say Is", 'albumArtAssetId': 1},
+            {'assetId': 79930756748021, 'artist': 'Love Sleep Repeat', 'title': 'Autumn Lofi Lounge', 'albumArtAssetId': 1},
+            {'assetId': 112503816496228, 'artist': 'Entspannungsmusik', 'title': 'O Holy Night (Celestial Ambient)', 'albumArtAssetId': 1},
+            {'assetId': 1841271614, 'artist': 'KPM Main Series', 'title': 'Friendship (a)', 'albumArtAssetId': 1},
+            {'assetId': 1845864592, 'artist': 'Walt Rockman', 'title': 'Racing Monster Trucks A', 'albumArtAssetId': 1},
+            {'assetId': 1846218442, 'artist': 'Sonoton Music', 'title': 'Space Mystery', 'albumArtAssetId': 1},
             {'assetId': 9038838298, 'artist': 'Sonoton Vanguard', 'title': 'Slaughter The Sons Of Anathema B', 'albumArtAssetId': 1},
             {'assetId': 9039940977, 'artist': 'Annihilation', 'title': 'Creatures Of Power', 'albumArtAssetId': 1},
             {'assetId': 1843564290, 'artist': 'Pantheon Classics', 'title': 'Peer Gynt Suite No.1 1st Mov. Morning', 'albumArtAssetId': 1},

@@ -62,7 +62,14 @@
     1837608824,
     101174169678880,
     76174073119985,
-    1837214849
+    1837214849,
+    1845864592,
+    1846218442,
+    118588167376171,
+    121699214356708,
+    79930756748021,
+    112503816496228,
+    1841271614
   ],
   "excludedTracks": [
     {
@@ -264,6 +271,34 @@
     {
       "artist": "Imade Saputra",
       "title": "Creole Square Dance"
+    },
+    {
+      "artist": "Walt Rockman",
+      "title": "Racing Monster Trucks A"
+    },
+    {
+      "artist": "Sonoton Music",
+      "title": "Space Mystery"
+    },
+    {
+      "artist": "Wartonno",
+      "title": "Echoes of the Liminal"
+    },
+    {
+      "artist": "Clet Valentine",
+      "title": "What I'm Trying To Say Is"
+    },
+    {
+      "artist": "Love Sleep Repeat",
+      "title": "Autumn Lofi Lounge"
+    },
+    {
+      "artist": "Entspannungsmusik",
+      "title": "O Holy Night (Celestial Ambient)"
+    },
+    {
+      "artist": "KPM Main Series",
+      "title": "Friendship (a)"
     }
   ],
   "excludedTrackWords": [
